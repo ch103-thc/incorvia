@@ -2,6 +2,7 @@
 	import Icon from '@iconify/svelte';
 
 	let openFaqIndex = null;
+	let billingPeriod = 'monthly';
 
 	function toggleFaq(index) {
 		openFaqIndex = openFaqIndex === index ? null : index;
@@ -17,7 +18,7 @@
 		{
 			question: 'Can I upgrade or downgrade my plan anytime?',
 			answer:
-				'Yes. You can start with the Launch plan and upgrade to Scale or Max as your team grows. Upgrades take effect immediately with prorated billing. Downgrades apply at the next billing cycle.',
+				'Yes, absolutely. You can upgrade from Free to Pro, Business, or Enterprise at any time. Upgrades take effect immediately with prorated billing. Downgrades apply at the next billing cycle. For Enterprise upgrades, our sales team will help you transition smoothly with dedicated onboarding support.',
 			icon: 'mdi:arrow-up-down'
 		},
 		{
@@ -29,19 +30,19 @@
 		{
 			question: 'Is my data secure and backed up?',
 			answer:
-				'All plans include standard security with encrypted data storage. Scale adds enhanced protection with two-factor authentication, while Max offers enterprise-grade security and compliance with daily backups.',
+				'Security is our top priority across all plans. Free includes standard encryption, Pro adds two-factor authentication, Business provides enterprise-grade security with daily backups and compliance features, and Enterprise offers the highest level of protection with SSO, SAML authentication, advanced audit logs, and optional private cloud deployment for maximum control.',
 			icon: 'mdi:shield-lock-outline'
 		},
 		{
 			question: 'Do you offer customer support?',
 			answer:
-				'Yes! We provide email support for all plans. Launch users receive email support within 48 hours. Scale users enjoy priority support with 12-hour response time, and Max users get 24/7 dedicated support with a personal account manager.',
+				'Yes, we provide comprehensive support at every level. Free users receive email support within 48 hours, Pro users get priority support with 12-hour response times, Business users enjoy 24/7 dedicated support with a personal account manager, and Enterprise customers receive premium white-glove support with guaranteed SLA response times and a dedicated customer success team.',
 			icon: 'mdi:message-text-outline'
 		},
 		{
 			question: 'Can I integrate with other tools?',
 			answer:
-				'We offer integrations with 100+ popular tools including Slack, Google Workspace, Microsoft 365, Salesforce, and more. Launch supports basic integrations, Scale includes multi-device syncing, and Max unlocks full custom API access and advanced integrations with enterprise systems.',
+				'We offer integrations with 100+ popular tools including Slack, Google Workspace, Microsoft 365, Salesforce, and more. Free supports basic integrations, Pro includes multi-device syncing and enhanced integrations, Business unlocks custom API access and advanced integrations, and Enterprise provides fully customisable integration solutions with dedicated technical support to connect any system your organisation uses.',
 			icon: 'mdi:puzzle-outline'
 		},
 		{
@@ -53,32 +54,37 @@
 		{
 			question: 'Do you offer discounts for annual plans?',
 			answer:
-				'Yes! Save 20% when you choose annual billing for any plan. Larger teams and organisations using the Max plan can contact sales for additional enterprise discounts.',
+				"Yes! Save up to 20% when you choose annual billing on Pro or Business plans. Enterprise plans feature custom pricing tailored to your organisation's specific needs, user count, and requirements. Contact our sales team to discuss volume discounts and multi-year agreements for additional savings.",
 			icon: 'mdi:tag-outline'
+		},
+		{
+			question: 'Can Incorvia support large organisations?',
+			answer:
+				'Absolutely. Our Enterprise plan is specifically designed for large organisations with complex requirements. We support unlimited users, offer dedicated infrastructure, provide advanced admin controls for user provisioning, and can accommodate custom security and compliance needs. Many Fortune 500 companies trust Incorvia for their mission-critical workflows.',
+			icon: 'ic:round-domain'
 		}
 	];
 
 	const features = [
 		{
-			icon: 'mynaui:lightning',
-			title: 'Lightning Fast',
-			description:
-				'Experience blazing fast performance that keeps your team productive and efficient.'
+			icon: 'basil:document-outline',
+			title: 'Company Knowledge',
+			description: 'One home that’s organised, searchable, and accurate.'
 		},
 		{
-			icon: 'stash:shield-check',
-			title: 'Secure & Reliable',
-			description: 'Enterprise-grade security with 99.9% uptime guarantee to keep your data safe.'
+			icon: 'mingcute:search-line',
+			title: 'Enterprise Search',
+			description: 'Instantly surface answers across Incorvia and connected apps.'
+		},
+		{
+			icon: 'si:projects-line',
+			title: 'Integrated Projects',
+			description: 'Organise tasks, monitor progress, and keep teams aligned.'
 		},
 		{
 			icon: 'mdi:puzzle-outline',
-			title: 'Easy Integration',
-			description: 'Seamlessly connect with your favorite tools and workflows in minutes.'
-		},
-		{
-			icon: 'streamline-ultimate:google-analytics-logo',
-			title: 'Advanced Analytics',
-			description: 'Get actionable insights with powerful analytics and reporting tools.'
+			title: 'Workflows & Integrations',
+			description: 'Automate any process and integrate your tools seamlessly.'
 		}
 	];
 
@@ -178,7 +184,7 @@
 			name: 'Robert Lee',
 			role: 'CTO, BrightFuture Systems',
 			avatar: '/img/robert-lee.jpeg',
-			text: 'Highly customizable and robust. It integrates perfectly with our existing workflow and continues to impress our entire dev team.'
+			text: 'Highly customisable and robust. It integrates perfectly with our existing workflow and continues to impress our entire dev team.'
 		},
 		{
 			name: 'Olivia Perez',
@@ -247,7 +253,8 @@
 				lastName: '',
 				email: '',
 				subject: 'general',
-				message: ''
+				message: '',
+				phone: ''
 			};
 
 			isSubmitting = false;
@@ -258,10 +265,10 @@
 <!-- Hero Section -->
 <section class="hero">
 	<div class="hero-content">
-		<h1 class="hero-title">Inspire Change. Drive Results.</h1>
+		<h1 class="hero-title">One AI work platform<br />for any kind of work</h1>
 		<p class="hero-subtitle">
-			Discover the power of our innovative platform that helps you achieve unprecedented growth and
-			success in the digital age.
+			Plan and execute work across projects, sales, marketing, IT,<br />and engineering with a
+			unified, AI-first product suite.
 		</p>
 
 		<!-- Button Container -->
@@ -276,8 +283,8 @@
 <section class="section">
 	<h2 class="section-title">Built for growth, ready to scale.</h2>
 	<p class="section-description">
-		Unlock your potential with powerful tools that streamline workflows, boost productivity, and
-		drive results.
+		Real-time dashboards, automated workflows, and powerful integrations that save your team 10+
+		hours per week on repetitive tasks.
 	</p>
 
 	<div class="features-grid">
@@ -297,10 +304,10 @@
 
 <!-- Integrations Section -->
 <section class="section">
-	<h2 class="section-title">Seamlessly integrate with your favorite tools</h2>
+	<h2 class="section-title">Connect your tools and work smarter</h2>
 	<p class="section-description">
-		Connect Incorvia with the apps you already use. Our platform integrates with 100+ popular tools
-		to streamline your workflow.
+		Discover 200+ integrations and apps that help you work seamlessly,<br />centralise information,
+		and boost collaboration.
 	</p>
 
 	<div class="integrations-grid">
@@ -327,9 +334,10 @@
 
 <!-- Reviews Section -->
 <section class="section">
-	<h2 class="section-title">Loved by closers</h2>
+	<h2 class="section-title">Built for teams that move fast</h2>
 	<p class="section-description">
-		Join thousands of satisfied customers who have<br />transformed their business with Incorvia.
+		Join thousands of businesses that have transformed their<br />workflows and boosted productivity
+		with Incorvia.
 	</p>
 
 	<div class="reviews-container">
@@ -337,7 +345,7 @@
 			<div class="review-slide {Math.floor(currentReviewIndex / 3) === 0 ? 'active' : ''}">
 				{#each reviews.slice(0, 3) as review}
 					<div class="review-card">
-						<p class="review-text">{review.text}</p>
+						<p class="review-text">"{review.text}"</p>
 						<div class="review-author">
 							<div class="author-avatar">
 								<img src={review.avatar} alt={review.name} />
@@ -354,7 +362,7 @@
 			<div class="review-slide {Math.floor(currentReviewIndex / 3) === 1 ? 'active' : ''}">
 				{#each reviews.slice(3, 6) as review}
 					<div class="review-card">
-						<p class="review-text">{review.text}</p>
+						<p class="review-text">"{review.text}"</p>
 						<div class="review-author">
 							<div class="author-avatar">
 								<img src={review.avatar} alt={review.name} />
@@ -406,16 +414,47 @@
 		you grow.
 	</p>
 
+	<div class="pricing-controls">
+		<div class="billing-toggle-wrapper">
+			<div class="billing-toggle">
+				<button
+					class="toggle-option {billingPeriod === 'monthly' ? 'active' : ''}"
+					on:click={() => (billingPeriod = 'monthly')}
+				>
+					Monthly
+				</button>
+				<button
+					class="toggle-option {billingPeriod === 'yearly' ? 'active' : ''}"
+					on:click={() => (billingPeriod = 'yearly')}
+				>
+					Yearly
+				</button>
+			</div>
+			<span class="save-badge">Save up to 20% with yearly</span>
+		</div>
+
+		<div class="guarantee-badge">
+			<Icon icon="icon-park-solid:check-one" width="20" height="20" />
+			<span>100% Money-Back Guarantee</span>
+		</div>
+	</div>
+
 	<div class="pricing-grid">
 		<div class="pricing-card">
 			<div class="plan-header">
-				<h3 class="plan-name">Launch</h3>
-				<div class="plan-divider"></div>
+				<h3 class="plan-name">Free</h3>
 				<div class="plan-price-section">
-					<div class="plan-starting">Starting at</div>
-					<div class="plan-price">$19</div>
+					<div class="price-with-period">
+						<!-- For Free plan -->
+						<div class="plan-price">
+							${billingPeriod === 'yearly' ? '0' : '0'}
+						</div>
+						<span class="price-unit">per member /<br />month</span>
+					</div>
+					<div class="price-description">
+						For individuals to organise personal projects and life.
+					</div>
 				</div>
-				<div class="plan-divider"></div>
 			</div>
 
 			<div class="plan-includes">
@@ -447,22 +486,26 @@
 					</li>
 				</ul>
 			</div>
-			<button class="plan-button">Get Started with Launch</button>
+			<button class="plan-button">Get Started</button>
 		</div>
 
 		<div class="pricing-card">
 			<div class="plan-header">
-				<h3 class="plan-name">Scale</h3>
-				<div class="plan-divider"></div>
+				<h3 class="plan-name">Pro</h3>
 				<div class="plan-price-section">
-					<div class="plan-starting">Starting at</div>
-					<div class="plan-price">$49</div>
+					<div class="price-with-period">
+						<!-- For Pro plan -->
+						<div class="plan-price">
+							${billingPeriod === 'yearly' ? '10' : '12'}
+						</div>
+						<span class="price-unit">per member /<br />month</span>
+					</div>
+					<div class="price-description">For small teams and professionals to work together.</div>
 				</div>
-				<div class="plan-divider"></div>
 			</div>
 
 			<div class="plan-includes">
-				<h4 class="includes-title">Everything on Launch +</h4>
+				<h4 class="includes-title">Everything on Free +</h4>
 				<ul class="plan-features">
 					<li>
 						<span class="feature-dot"></span>
@@ -490,22 +533,26 @@
 					</li>
 				</ul>
 			</div>
-			<button class="plan-button">Get Started with Scale</button>
+			<button class="plan-button">Get Started</button>
 		</div>
 
 		<div class="pricing-card">
 			<div class="plan-header">
-				<h3 class="plan-name">Max</h3>
-				<div class="plan-divider"></div>
+				<h3 class="plan-name">Business</h3>
 				<div class="plan-price-section">
-					<div class="plan-starting">Starting at</div>
-					<div class="plan-price">$99</div>
+					<div class="price-with-period">
+						<!-- For Business plan -->
+						<div class="plan-price">
+							${billingPeriod === 'yearly' ? '20' : '24'}
+						</div>
+						<span class="price-unit">per member /<br />month</span>
+					</div>
+					<div class="price-description">For growing businesses to streamline teamwork.</div>
 				</div>
-				<div class="plan-divider"></div>
 			</div>
 
 			<div class="plan-includes">
-				<h4 class="includes-title">Everything on Scale +</h4>
+				<h4 class="includes-title">Everything on Pro +</h4>
 				<ul class="plan-features">
 					<li>
 						<span class="feature-dot"></span>
@@ -537,7 +584,60 @@
 					</li>
 				</ul>
 			</div>
-			<button class="plan-button">Get Started with Max</button>
+			<button class="plan-button">Get Started</button>
+		</div>
+
+		<div class="pricing-card">
+			<div class="plan-header">
+				<h3 class="plan-name">Enterprise</h3>
+				<div class="plan-price-section">
+					<div class="price-with-period">
+						<div class="custom-pricing">Custom pricing</div>
+					</div>
+					<div class="price-description">
+						For organisations requiring advanced control, security, and dedicated support.
+					</div>
+				</div>
+			</div>
+
+			<div class="plan-includes">
+				<h4 class="includes-title">Everything on Business +</h4>
+				<ul class="plan-features">
+					<li>
+						<span class="feature-dot"></span>
+						Unlimited users & workspaces
+					</li>
+					<li>
+						<span class="feature-dot"></span>
+						Advanced admin controls & user provisioning
+					</li>
+					<li>
+						<span class="feature-dot"></span>
+						SSO & SAML authentication
+					</li>
+					<li>
+						<span class="feature-dot"></span>
+						Advanced audit logs & compliance reporting
+					</li>
+					<li>
+						<span class="feature-dot"></span>
+						Custom SLA agreements (99.9% uptime)
+					</li>
+					<li>
+						<span class="feature-dot"></span>
+						Dedicated infrastructure & private cloud options
+					</li>
+					<li>
+						<span class="feature-dot"></span>
+						White-label & custom branding
+					</li>
+					<li>
+						<span class="feature-dot"></span>
+						Personalised onboarding & training program
+					</li>
+				</ul>
+			</div>
+			<button class="plan-button">Contact Sales</button>
 		</div>
 	</div>
 </section>
@@ -759,13 +859,14 @@
 	}
 
 	.hero-title {
-		font-size: 3rem;
+		font-size: 4.5rem;
+		font-weight: 200;
 		margin-bottom: 1.5rem;
 		line-height: 1.2;
 	}
 
 	.hero-subtitle {
-		font-size: 1.5rem;
+		font-size: 1.2rem;
 		margin-bottom: 2.5rem;
 		opacity: 0.95;
 		font-weight: 300;
@@ -832,19 +933,17 @@
 
 	.section-title {
 		font-size: 3rem;
-		font-weight: 700;
+		font-weight: 200;
 		text-align: center;
 		margin-bottom: 1.5rem;
-		background: black;
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		background-clip: text;
+		color: black;
 	}
 
 	.section-description {
-		font-size: 1.3rem;
+		font-size: 1.2rem;
 		text-align: center;
-		color: #666;
+		opacity: 0.95;
+		font-weight: 300;
 		max-width: 800px;
 		margin: 0 auto 4rem;
 		line-height: 1.6;
@@ -1153,11 +1252,76 @@
 		}
 	}
 
+	.pricing-controls {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 1.5rem;
+	}
+
+	.guarantee-badge {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		padding: 0.75rem 1.25rem;
+		background: #f0f9ff;
+		border: 1px solid #bae6fd;
+		border-radius: 50px;
+		color: #0369a1;
+		font-weight: 600;
+		font-size: 0.9rem;
+	}
+
+	.billing-toggle-wrapper {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+	}
+
+	.billing-toggle {
+		display: flex;
+		background: #f5f5f5;
+		border-radius: 50px;
+		padding: 0.25rem;
+		gap: 0.25rem;
+	}
+
+	.save-badge {
+		background: black;
+		color: white;
+		padding: 0.5rem 0.75rem;
+		border-radius: 24px;
+		font-size: 0.75rem;
+		font-weight: 700;
+	}
+
+	.toggle-option {
+		padding: 0.75rem 1.5rem;
+		border: none;
+		background: transparent;
+		border-radius: 50px;
+		font-weight: 600;
+		font-size: 0.9rem;
+		cursor: pointer;
+		transition: all 0.3s ease;
+		color: #666;
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+	}
+
+	.toggle-option.active {
+		background: white;
+		color: #333;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	}
+
 	.pricing-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+		grid-template-columns: repeat(4, 1fr);
 		gap: 2rem;
-		margin-top: 4rem;
+		margin-top: 1rem;
 		max-width: 1200px;
 	}
 
@@ -1180,31 +1344,42 @@
 	.plan-name {
 		font-size: 1.5rem;
 		font-weight: 700;
-		margin-bottom: 1rem;
 		color: #333;
 		text-align: left;
-	}
-
-	.plan-divider {
-		height: 1px;
-		background: linear-gradient(90deg, transparent, #e0e0e0, transparent);
-		margin: 1rem 0;
+		margin-bottom: 1.5rem;
 	}
 
 	.plan-price-section {
 		text-align: left;
-		margin: 1.5rem 0;
+		margin: 0;
+		min-height: 120px;
+		margin-bottom: -1rem;
 	}
 
-	.plan-starting {
-		font-size: 0.9rem;
-		color: #666;
-		margin-bottom: 0.5rem;
-		font-weight: 500;
+	.custom-pricing {
+		color: #555;
+		margin-bottom: 1rem;
+	}
+
+	.price-with-period {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		margin-bottom: 1rem;
+	}
+
+	.price-unit {
+		font-size: 1rem;
+		color: #555;
+	}
+
+	.price-description {
+		margin-top: 0;
+		text-align: left;
 	}
 
 	.plan-price {
-		font-size: 2rem;
+		font-size: 2.5rem;
 		font-weight: 700;
 		background: black;
 		-webkit-background-clip: text;
@@ -1219,7 +1394,7 @@
 	}
 
 	.includes-title {
-		font-size: 1.1rem;
+		font-size: 1rem;
 		font-weight: 600;
 		color: #333;
 		margin-bottom: 1rem;
@@ -1244,8 +1419,8 @@
 	}
 
 	.feature-dot {
-		width: 8px;
-		height: 8px;
+		width: 6px;
+		height: 6px;
 		background: #555;
 		border-radius: 50%;
 		flex-shrink: 0;
@@ -1254,7 +1429,7 @@
 
 	.plan-button {
 		width: 100%;
-		padding: 1rem 2rem;
+		padding: 0.75rem 1.5rem;
 		border: 2px solid black;
 		border-radius: 8px;
 		font-size: 1rem;
@@ -1279,16 +1454,25 @@
 	}
 
 	@media (max-width: 768px) {
-		.pricing-card.featured {
-			transform: none;
-		}
-
 		.plan-price {
 			font-size: 3rem;
 		}
 
 		.pricing-card {
 			padding: 2rem 1.5rem;
+		}
+
+		.pricing-controls {
+			flex-direction: column;
+			align-items: stretch;
+		}
+
+		.guarantee-badge {
+			justify-content: center;
+		}
+
+		.billing-toggle {
+			justify-content: center;
 		}
 	}
 

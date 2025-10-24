@@ -18,11 +18,21 @@
 			<img src="/img/logo.png" alt="Incorvia logo" />
 		</a>
 		<ul class="nav-links">
-			<li><a href="/platform">Platform</a></li>
-			<li><a href="/solutions">Solutions</a></li>
-			<li><a href="/resources">Resources</a></li>
-			<li><a href="/enterprise">Enterprise</a></li>
+			<li>
+				<a href="/product">Product<Icon icon="icon-park-outline:down" width="16" height="16" /></a>
+			</li>
+			<li>
+				<a href="/solutions"
+					>Solutions<Icon icon="icon-park-outline:down" width="16" height="16" /></a
+				>
+			</li>
+			<li>
+				<a href="/resources"
+					>Resources<Icon icon="icon-park-outline:down" width="16" height="16" /></a
+				>
+			</li>
 			<li><a href="/pricing">Pricing</a></li>
+			<li><a href="/enterprise">Enterprise</a></li>
 		</ul>
 		<div class="nav-actions">
 			<a href="/login" class="login-link">Login</a>
@@ -178,6 +188,9 @@
 		border-radius: 4px;
 		text-decoration: none;
 		transition: color 0.3s ease;
+		display: flex;
+		align-items: center;
+		gap: 0.25rem;
 	}
 
 	.nav-links a:hover,
@@ -189,7 +202,7 @@
 	.nav-actions {
 		display: flex;
 		align-items: center;
-		gap: 1rem;
+		gap: 0.5rem;
 	}
 
 	.login-link {
